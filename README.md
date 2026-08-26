@@ -1,108 +1,109 @@
 # Terms-and-services
 Terms and services and privacy of Incandescent Forge Softwares
-# Politique de confidentialité
 
-**Dernière mise à jour :** 26 août 2026
+# Privacy Policy
+
+**Last updated:** August 26, 2026
 
 ## 1. Introduction
 
-Cette politique de confidentialité décrit la manière dont Ball Sorter (ci-après « l'Application »), développée et publiée par Incandescent Forge, traite les informations des utilisateurs.
+This Privacy Policy explains how Ball Sorter (the "Application"), developed and published by incandescent forge, handles user information.
 
-Nous accordons une grande importance à la protection de votre vie privée et nous nous engageons à être transparents concernant les données pouvant être traitées lors de l'utilisation de l'Application.
+We value your privacy and are committed to being transparent about any data that may be processed while you use the Application.
 
-## 2. Données collectées
+## 2. Information We Collect
 
-L'Application ne demande pas la création d'un compte utilisateur et ne collecte pas directement les informations personnelles suivantes :
+The Application does not require users to create an account and does not directly collect personal information such as:
 
-* Nom
-* Adresse e-mail
-* Adresse postale
-* Numéro de téléphone
+* Name
+* Email address
+* Postal address
+* Phone number
 * Contacts
 * Photos
-* Vidéos
-* Position GPS précise
+* Videos
+* Precise GPS location
 
-Toutefois, l'Application intègre le service publicitaire Google AdMob, qui peut collecter automatiquement certaines informations techniques nécessaires à l'affichage et à la diffusion des annonces.
+However, the Application uses Google AdMob to display advertisements. Google AdMob may automatically collect certain technical information required to provide and improve advertising services.
 
-Ces informations peuvent notamment inclure :
+This information may include:
 
-* Identifiants publicitaires de l'appareil (Advertising ID ou identifiants similaires)
-* Adresse IP (pouvant être utilisée pour estimer une localisation approximative)
-* Informations techniques sur l'appareil (modèle, système d'exploitation, langue, taille d'écran, etc.)
-* Informations relatives aux annonces affichées (impressions, clics, interactions)
-* Données de diagnostic et de performance permettant d'assurer le bon fonctionnement du service publicitaire.
+* Advertising identifiers (Advertising ID or similar device identifiers)
+* IP address (which may be used to estimate an approximate location)
+* Device information (such as device model, operating system, language, and screen size)
+* Advertising interaction data (ad impressions, clicks, and other interactions)
+* Diagnostic and performance information related to the advertising service
 
-## 3. Utilisation des données
+## 3. How Information Is Used
 
-Les données collectées par Google AdMob peuvent être utilisées pour :
+Information collected through Google AdMob may be used to:
 
-* Afficher des annonces publicitaires.
-* Mesurer les performances des annonces.
-* Prévenir les activités frauduleuses.
-* Garantir la sécurité et la conformité des services publicitaires.
+* Display advertisements
+* Measure advertising performance
+* Prevent fraudulent activity
+* Ensure the security and integrity of advertising services
 
-L'Application n'utilise pas ces données pour identifier personnellement les utilisateurs.
+The Application does not use this information to personally identify users.
 
-## 4. Partage des données
+## 4. Data Sharing
 
-Les données mentionnées ci-dessus peuvent être transmises à Google, via le SDK Google Mobile Ads (AdMob), afin d'assurer le fonctionnement des services publicitaires.
+The information described above may be shared with Google through the Google Mobile Ads (AdMob) SDK in order to provide advertising services.
 
-Pour plus d'informations sur le traitement des données par Google :
+For more information about how Google processes data, please visit:
 
 * https://policies.google.com/privacy
 * https://support.google.com/admob
 
-## 5. Sauvegarde des données
+## 5. Local Save Data
 
-L'Application peut enregistrer une sauvegarde locale de votre progression directement sur votre appareil.
+The Application may store your game progress locally on your device.
 
-Ces sauvegardes :
+These save files:
 
-* restent stockées localement ;
-* ne sont pas transmises au développeur ;
-* ne sont pas synchronisées sur un serveur.
+* are stored only on your device;
+* are not transmitted to the developer;
+* are not synchronized with any online server.
 
-## 6. Sécurité
+## 6. Data Security
 
-Les communications entre l'Application et les services Google utilisés pour la diffusion des annonces sont protégées par des mécanismes de chiffrement adaptés (HTTPS/TLS).
+Communications between the Application and Google services used for advertising are protected using industry-standard encryption technologies (HTTPS/TLS).
 
-## 7. Conservation des données
+## 7. Data Retention
 
-Le développeur ne conserve aucune donnée personnelle concernant les utilisateurs.
+The developer does not retain any personal information about users.
 
-Les données éventuellement collectées par Google AdMob sont traitées conformément aux politiques de confidentialité de Google.
+Any data collected by Google AdMob is processed and retained according to Google's own Privacy Policy.
 
-## 8. Droits des utilisateurs
+## 8. Your Rights
 
-Selon votre pays de résidence, vous pouvez disposer de droits concernant vos données personnelles, notamment les droits d'accès, de rectification, d'effacement ou d'opposition.
+Depending on your country or region, you may have rights regarding your personal data, including the right to access, correct, delete, or object to certain processing.
 
-Les traitements réalisés par Google sont soumis à la politique de confidentialité de Google.
+Requests concerning data processed by Google are subject to Google's Privacy Policy.
 
-## 9. Publicités
+## 9. Advertising
 
-L'Application affiche des annonces fournies par Google AdMob.
+The Application displays advertisements provided by Google AdMob.
 
-Google peut utiliser certaines informations techniques afin de diffuser, mesurer et sécuriser les annonces conformément à sa politique de confidentialité.
+Google may process certain technical information to deliver, measure, and protect advertisements in accordance with its Privacy Policy.
 
-## 10. Enfants
+## 10. Children's Privacy
 
-L'Application est destinée à un public général et n'est pas spécifiquement conçue pour les enfants de moins de 13 ans.
+The Application is intended for a general audience and is not specifically directed toward children under the age of 13.
 
-## 11. Modifications
+## 11. Changes to This Privacy Policy
 
-Cette politique de confidentialité peut être mise à jour afin de refléter les évolutions de l'Application ou des exigences légales.
+This Privacy Policy may be updated from time to time to reflect changes to the Application or applicable legal requirements.
 
-La date de la dernière mise à jour figure en haut du présent document.
+The latest revision date is shown at the top of this document.
 
 ## 12. Contact
 
-Pour toute question concernant cette politique de confidentialité, vous pouvez nous contacter à l'adresse suivante :
+If you have any questions regarding this Privacy Policy, please contact:
 
-**E-mail :** incandescent.forge@gmail.com
+**Email:** incandescent.forge@gmail.com
 
 ---
 
-**Développeur :** incandescent.forge
+**Developer:** incandescent forge
 
-**Application :** Ball Sorter
+**Application:** Ball Sorter
