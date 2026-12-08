@@ -7,7 +7,7 @@ Terms and services and privacy of Incandescent Forge Softwares
 
 ## 1. Introduction
 
-This Privacy Policy explains how Ball Sorter (the "Application"), developed and published by incandescent forge, handles user information.
+This Privacy Policy explains how Ball Shifter (the "Application"), developed and published by incandescent forge, handles user information.
 
 We value your privacy and are committed to being transparent about any data that may be processed while you use the Application.
 
@@ -106,4 +106,4 @@ If you have any questions regarding this Privacy Policy, please contact:
 
 **Developer:** incandescent forge
 
-**Application:** Ball Sorter
+**Application:** Ball Shifter
