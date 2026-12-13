@@ -7,13 +7,13 @@ Terms and services and privacy of Incandescent Forge Softwares
 
 ## 1. Introduction
 
-This Privacy Policy explains how Ball Shifter (the "Application"), developed and published by incandescent forge, handles user information.
+This Privacy Policy explains how Ball Shifter and Strap Ahoy (the "Applications"), developed and published by incandescent forge, handles user information.
 
-We value your privacy and are committed to being transparent about any data that may be processed while you use the Application.
+We value your privacy and are committed to being transparent about any data that may be processed while you use the Applications.
 
 ## 2. Information We Collect
 
-The Application does not require users to create an account and does not directly collect personal information such as:
+The Applications does not require users to create an account and does not directly collect personal information such as:
 
 * Name
 * Email address
@@ -24,7 +24,7 @@ The Application does not require users to create an account and does not directl
 * Videos
 * Precise GPS location
 
-However, the Application uses Google AdMob to display advertisements. Google AdMob may automatically collect certain technical information required to provide and improve advertising services.
+However, the Applications uses Google AdMob to display advertisements. Google AdMob may automatically collect certain technical information required to provide and improve advertising services.
 
 This information may include:
 
@@ -43,7 +43,7 @@ Information collected through Google AdMob may be used to:
 * Prevent fraudulent activity
 * Ensure the security and integrity of advertising services
 
-The Application does not use this information to personally identify users.
+The Applications does not use this information to personally identify users.
 
 ## 4. Data Sharing
 
@@ -56,7 +56,7 @@ For more information about how Google processes data, please visit:
 
 ## 5. Local Save Data
 
-The Application may store your game progress locally on your device.
+The Applications may store your game progress locally on your device.
 
 These save files:
 
@@ -66,7 +66,7 @@ These save files:
 
 ## 6. Data Security
 
-Communications between the Application and Google services used for advertising are protected using industry-standard encryption technologies (HTTPS/TLS).
+Communications between the Applications and Google services used for advertising are protected using industry-standard encryption technologies (HTTPS/TLS).
 
 ## 7. Data Retention
 
@@ -82,17 +82,17 @@ Requests concerning data processed by Google are subject to Google's Privacy Pol
 
 ## 9. Advertising
 
-The Application displays advertisements provided by Google AdMob.
+The Applications displays advertisements provided by Google AdMob.
 
 Google may process certain technical information to deliver, measure, and protect advertisements in accordance with its Privacy Policy.
 
 ## 10. Children's Privacy
 
-The Application is intended for a general audience and is not specifically directed toward children under the age of 13.
+The Applications is intended for a general audience and is not specifically directed toward children under the age of 13.
 
 ## 11. Changes to This Privacy Policy
 
-This Privacy Policy may be updated from time to time to reflect changes to the Application or applicable legal requirements.
+This Privacy Policy may be updated from time to time to reflect changes to the Applications or applicable legal requirements.
 
 The latest revision date is shown at the top of this document.
 
@@ -106,4 +106,4 @@ If you have any questions regarding this Privacy Policy, please contact:
 
 **Developer:** incandescent forge
 
-**Application:** Ball Shifter
+**Applications:** Ball Shifter / Strap Ahoy
